@@ -8,7 +8,7 @@
 - Play app (WP6): `scripts/run_play.sh` → 127.0.0.1:8798, docs/PLAY.md; built on tag `research-freeze`.
   Research viewer: `scripts/run_viewer.sh` → 127.0.0.1:8797.
 - Reproduction from a fresh clone: `docs/REPRODUCTION.md`.
-- For the human: `docs/OPEN_QUESTIONS.md` (named tunnel + Cloudflare Access then token rotation; the
+- For the human: `docs/OPEN_QUESTIONS.md` (the named tunnel + Cloudflare Access and token rotation were done 2026-11-08, docs/TUNNEL.md; the
   9.5 GB synapse file was deleted 2026-11-08 at the human's request; a pre-registered 013 on steering gain). Nothing in BLOCKERS is open.
 - The sections below are the history up to 2026-11-06 (experiments 001–009), kept for context.
 

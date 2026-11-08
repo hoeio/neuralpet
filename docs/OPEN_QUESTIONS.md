@@ -44,3 +44,4 @@ delete the big file to free space (I will not delete data). It is re-downloadabl
   Public hostnames → add `pet` → `http://127.0.0.1:8798`, `neuralpet` → `http://127.0.0.1:8797` → add
   `pet.<your domain>` to `NEURALPET_PLAY_HOSTS` in `.env`. Then token rotation and stopping the 8797 quick
   tunnel (held back until Access works, so your current link keeps working).
+- **Update, same day:** the human set up the hostnames and Access; verified, tokens rotated, quick tunnel for 8797 stopped (docs/TUNNEL.md). Resolved.
