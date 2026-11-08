@@ -31,3 +31,16 @@ delete the big file to free space (I will not delete data). It is re-downloadabl
   The same new plan should also match the rule-6 generic substitute on its *realised* reward dopamine
   (in 012 it was matched only in expectation: reports/FINAL.md, reviews/final.md #3) and include a
   learning-off condition.
+
+## 2026-11-08 (later): human asked to do the tunnel move and the file deletion
+- **Done:** deleted `data/flywire/flywire_synapses_783.feather` (9.5 GB). `data/mb/shapes.npz` was already
+  built; re-download with `scripts/fetch_flywire.py --synapses` if shapes ever need rebuilding.
+- **Not done, needs the dashboard:** the running named tunnel `macbook-tunnel` (4f42dea0…) is managed
+  remotely (token file), so its public hostnames and any Access application can only be changed in the
+  Cloudflare dashboard or with an API token. This machine only has `cert.pem`, which cannot create Access
+  policies. I did not expose anything on a stable hostname without Access in front.
+  Steps: Zero Trust → Access → Applications → Add self-hosted app for `pet.<your domain>` and
+  `neuralpet.<your domain>`, policy "allow: your email" → then Networks → Tunnels → macbook-tunnel →
+  Public hostnames → add `pet` → `http://127.0.0.1:8798`, `neuralpet` → `http://127.0.0.1:8797` → add
+  `pet.<your domain>` to `NEURALPET_PLAY_HOSTS` in `.env`. Then token rotation and stopping the 8797 quick
+  tunnel (held back until Access works, so your current link keeps working).
