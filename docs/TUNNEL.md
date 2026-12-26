@@ -81,10 +81,10 @@ are sent incrementally. Each update is ~0.4 KB; median latency through the tunne
   so treat the link like a password.
 
 ## 2026-11-08: named tunnel + Cloudflare Access (done by the human), tokens rotated
-- The human added `neuralpet.armymacdomain3069.uk` → `http://127.0.0.1:8797` and `pet.armymacdomain3069.uk`
+- The human added `neuralpet.example.com` → `http://127.0.0.1:8797` and `pet.example.com`
   → `http://127.0.0.1:8798` to the dashboard-managed tunnel `macbook-tunnel`, with Cloudflare Access in front.
 - Checked without signing in: both return 302 to the Access login (`*.cloudflareaccess.com`). A first check,
   before the policy was fixed, reached the origins directly; nothing was changed until Access redirected.
-- Then: both tokens rotated (lines deleted from `.env`, servers restarted), `NEURALPET_PLAY_HOSTS=pet.armymacdomain3069.uk`
+- Then: both tokens rotated (lines deleted from `.env`, servers restarted), `NEURALPET_PLAY_HOSTS=pet.example.com`
   set in `.env` (`scripts/run_play.sh` reads it), the 8797 quick tunnel stopped. Old token links no longer work.
   Locally: new viewer token 200, wrong token 403; play app accepts Host `pet.…`, rejects others with 421.
